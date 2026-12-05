@@ -1,0 +1,14 @@
+{
+  "name": "claude-mission-control",
+  "description": "Mission control: a Claude Code pane for your sessions, subagents, pull requests and merges.",
+  "owner": { "name": "afovea" },
+  "plugins": [
+    {
+      "name": "mission-control",
+      "source": "./",
+      "description": "A pane beside the chat: your other sessions in this project, this session's subagents, your open PRs, branches not yet in a PR, recent merges and, optionally, a merge queue.",
+      "category": "productivity",
+      "keywords": ["pane", "sessions", "subagents", "pull-requests", "merge-queue"]
+    }
+  ]
+}
